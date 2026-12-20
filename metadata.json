@@ -1,0 +1,8 @@
+{
+  "name": "Remix st. Gigs",
+  "description": "From Skills to Earnings. A student-first earning ecosystem connecting college students with verified gigs, SkillProof evidence, team missions, and earning simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
